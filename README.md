@@ -52,6 +52,8 @@ A user-friendly booking system is essential for:
 | Section Title  | Quicksand        | 500 (Medium)      | 24px      |
 | Body Text      | Quicksand        | 500 (Medium)      | 14px      |
 | Custom Heading | Quicksand        | 600 (SemiBold)    | 25px      |
+| Icon text      | Quicksand        | 500 (Medium)      | 12px      |
+
 
 ### 📐 Why Design Properties Matter
 
@@ -61,3 +63,20 @@ Identifying design properties in a mockup is essential for:
 - **Efficiency**: Speeds up development by providing clear styling guidelines for components.
 - **Accessibility**: Helps maintain readable contrast ratios and scalable typography.
 - **Collaboration**: Bridges the gap between designers and developers, reducing miscommunication.
+
+## 🧑‍💻 Project Roles and Responsibilities
+
+This project follows a collaborative full-stack development model. Each role contributes to the success of the StayEase Airbnb clone by ensuring quality, functionality, and user experience.
+
+| Role               | Responsibilities                                                                 |
+|--------------------|----------------------------------------------------------------------------------|
+| **Project Manager** | Oversees project timeline, coordinates team efforts, manages deliverables, and ensures milestones are met. |
+| **Frontend Developers** | Build responsive UI components, integrate design specs from Figma, and ensure cross-device compatibility. |
+| **Backend Developers** | Develop RESTful APIs, manage database schemas, implement business logic, and ensure secure data flow. |
+| **Designers**       | Create mockups, define color and typography styles, maintain design consistency, and ensure intuitive UX. |
+| **QA/Testers**      | Write and execute test cases, perform manual and automated testing, and report bugs for resolution. |
+| **DevOps Engineers** | Set up deployment pipelines, manage CI/CD workflows, monitor server infrastructure, and ensure uptime. |
+| **Product Owner**   | Define product requirements, prioritize features, and represent stakeholder interests throughout development. |
+| **Scrum Master**    | Facilitate agile ceremonies, remove blockers, promote team collaboration, and track sprint progress. |
+
+
