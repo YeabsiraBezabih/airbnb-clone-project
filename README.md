@@ -1,4 +1,4 @@
-# airbnb-clone-project
+# AirBnB Clone Project
 
 ## 🧩 UI/UX Design Planning
 
@@ -79,4 +79,23 @@ This project follows a collaborative full-stack development model. Each role con
 | **Product Owner**   | Define product requirements, prioritize features, and represent stakeholder interests throughout development. |
 | **Scrum Master**    | Facilitate agile ceremonies, remove blockers, promote team collaboration, and track sprint progress. |
 
+## 🧩 UI Component Patterns  
 
+| Component               | Description                                                                 |
+|-------------------------|-----------------------------------------------------------------------------|
+| **Navbar**               | Includes logo, search bar, navigation links, and responsive hamburger menu. |
+| **Hero Section**         | Prominent banner with headline text and call-to-action button.              |
+| **Property Card**        | Displays image, title, price, location, and rating. Used in listing grids.  |
+| **Detail View Panel**    | Full property details including amenities, reviews, and booking form.       |
+| **Checkout Form**        | Simple layout for payment and booking confirmation.                         |
+| **Footer**               | Contains site links, social icons, and legal disclaimers.                   |
+| **Mobile Menu**          | Slide-out navigation for smaller screens.                                   |
+| **Showcase Section**     | Highlights featured properties or promotions.                               |
+| **Tablet View Layout**   | Adaptive layout for mid-sized screens with responsive grid adjustments.     |
+| **Homepage Layout**      | Structured layout with hero, featured listings, and call-to-action areas.   |
+| **Image Gallery**        | Scrollable image carousel for property previews.                            |
+| **Comment Section**      | UI for user reviews and feedback, includes star ratings and timestamps.     |
+| **Share Button**         | Allows users to share listings via social or direct link.                   |
+| **Properties Grid**      | Responsive grid layout for displaying multiple property cards.              |
+
+---
